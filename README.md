@@ -61,9 +61,10 @@ Perhitungan harga ada di **dua tempat**:
 Urutan perhitungan:
 
 1. **Subtotal** = jumlah (harga × jumlah) semua item
-2. **Pajak** = 10% × subtotal, dibulatkan ke rupiah terdekat
-3. **Biaya layanan** = Rp2.000 per pesanan
-4. **Total** = subtotal + pajak + biaya layanan
+2. **Diskon mahasiswa** = 10% × subtotal, dibulatkan ke rupiah terdekat (hanya untuk mahasiswa yang menunjukkan KTM ke kasir; selain itu Rp0)
+3. **Pajak** = 10% × (subtotal − diskon), dibulatkan ke rupiah terdekat
+4. **Biaya layanan** = Rp2.000 per pesanan, tidak didiskon
+5. **Total** = subtotal − diskon + pajak + biaya layanan
 
 ---
 
